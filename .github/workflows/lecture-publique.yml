@@ -28,10 +28,11 @@ jobs:
               # Un vrai clic dans le lecteur fournit le geste demandé sur mobile.
               video.evaluate("""v => {
                 v.addEventListener('click', () => v.play().catch(e => window.playError = e.name), {once: true});
-                v.textTracks[0].mode = 'showing';
               }""")
               video.click(position={"x": 30, "y": 30})
               page.wait_for_function("document.querySelector('video').currentTime > 1", timeout=20000)
+              video.evaluate("v => { v.textTracks[0].mode = 'showing'; }")
+              page.wait_for_function("document.querySelector('video').textTracks[0].cues?.length > 0", timeout=15000)
               data=video.evaluate("""v => ({
                 duration:v.duration, time:v.currentTime, muted:v.muted, volume:v.volume,
                 caption:v.textTracks[0].cues.length, captionLang:v.textTracks[0].language,
