@@ -1,0 +1,37 @@
+name: Monter les capsules Neuf Regards
+on:
+  push:
+    branches: [studio/capsules-fr]
+    paths:
+      - '.github/workflows/capsules-studio.yml'
+      - 'scripts/studio/**'
+permissions:
+  contents: read
+jobs:
+  montage:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Installer les outils de montage
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python -m venv /tmp/nr-studio
+          /tmp/nr-studio/bin/pip -q install faster-whisper==1.2.1
+      - name: Contrôler les sources
+        run: |
+          set -euo pipefail
+          for movie in dist/assets/videos/type-*.mp4; do
+            ffprobe -v error -show_entries stream=codec_name -of csv=p=0 "$movie"
+          done
+      - name: Monter les voix et synchroniser les sous-titres
+        if: ${{ hashFiles('scripts/studio/narrations.json') != '' }}
+        run: /tmp/nr-studio/bin/python scripts/studio/monter.py scripts/studio/narrations.json
+      - name: Conserver les capsules pour l'écoute et la publication
+        if: ${{ hashFiles('build/studio/*.mp4') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: capsules-neuf-regards
+          path: build/studio/
+          retention-days: 7
