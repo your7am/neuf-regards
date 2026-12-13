@@ -31,6 +31,27 @@ jobs:
           for movie in dist/assets/videos/type-*.mp4; do
             ffprobe -v error -show_entries stream=codec_name -of csv=p=0 "$movie"
           done
+      - name: Vérifier l'alignement avec la capsule source du type trois
+        if: ${{ hashFiles('scripts/studio/narrations.json') == '' }}
+        env:
+          HF_HUB_DISABLE_XET: 1
+        run: |
+          /tmp/nr-studio/bin/python - <<'PY'
+          import runpy
+          from pathlib import Path
+          lab = runpy.run_path("scripts/studio/monter.py")
+          name = Path("dist/assets/videos/type-03")
+          sections = [""]*6
+          for cue in name.with_suffix(".vtt").read_text().strip().split("\n\n")[1:]:
+              times, *words = cue.splitlines()
+              start = float(times.split(" --> ")[0].split(":")[-1])
+              card = sum(start >= cut for cut in lab["CARTES"][1:])
+              sections[card] += " " + " ".join(words)
+          model = lab["WhisperModel"]("small", device="cpu", compute_type="int8", cpu_threads=2)
+          sections = [s.strip() for s in sections]
+          _, _, duration = lab["reperes"](sections, name.with_suffix(".mp4"), model)
+          assert 57 < duration < 61
+          PY
       - name: Monter les voix et synchroniser les sous-titres
         if: ${{ hashFiles('scripts/studio/narrations.json') != '' }}
         env:
