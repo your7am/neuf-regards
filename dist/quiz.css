@@ -1,0 +1,131 @@
+.eq-shell {
+  width: min(100% - 2rem, 49rem);
+  margin: clamp(1.75rem, 5vw, 4.5rem) auto;
+  scroll-margin-block: 6rem;
+  color: #302c27;
+}
+.eq-shell, .eq-shell * { box-sizing: border-box; }
+.eq-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .75rem;
+  font-size: .9rem;
+  font-weight: 600;
+  color: #89452e;
+}
+.eq-progress {
+  display: block;
+  appearance: none;
+  width: 100%;
+  height: .3rem;
+  margin: .8rem 0 clamp(1.5rem, 4vw, 2.8rem);
+  accent-color: #a64e32;
+  color: #a64e32;
+  border: 0;
+  background: #e5ded2;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+.eq-progress::-webkit-progress-bar { background: #e5ded2; }
+.eq-progress::-webkit-progress-value { background: #a64e32; }
+.eq-progress::-moz-progress-bar { background: #a64e32; }
+.eq-shell .eq-title {
+  font: normal 500 clamp(2.1rem, 4.8vw, 3.65rem)/1.07 var(--serif, Georgia, serif);
+  color: #302c27;
+  letter-spacing: -.035em;
+  max-width: 22ch;
+  margin: 0 0 .85rem;
+  text-wrap: pretty;
+}
+.eq-title:focus { outline: none; }
+.eq-shell p { font-size: 1rem; line-height: 1.55; }
+.eq-instruction, .eq-intro { color: #635b52; margin: 0 0 1.5rem; }
+.eq-form fieldset { display: grid; gap: .55rem; margin: 0; padding: 0; border: 0; min-width: 0; }
+.eq-choice {
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+  position: relative;
+  min-height: 3.2rem;
+  padding: .8rem 1rem;
+  border: 1px solid #d6cec1;
+  background: #fffdf8;
+  border-radius: .65rem;
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+.eq-choice:has(input:checked) { border-color: #9c4a31; background: #f7ece3; }
+.eq-choice:has(input:focus-visible) { outline: 2px solid #895640; outline-offset: 2px; }
+.eq-choice input {
+  flex: 0 0 auto;
+  margin: 0;
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: #9c4a31;
+  cursor: pointer;
+}
+.eq-neutral { border-style: dashed; background: transparent; color: #625a4f; }
+.eq-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .75rem 1rem;
+  margin: 1.35rem 0;
+}
+.eq-shell button {
+  appearance: none;
+  min-height: 2.75rem;
+  font-family: inherit;
+  font-size: .97rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.eq-back {
+  color: #733e2c;
+  text-decoration: underline;
+  text-underline-offset: .21em;
+  background: transparent;
+  border: 0;
+  padding: .4rem .1rem;
+}
+.eq-primary {
+  background: #934329;
+  color: #fffdf8;
+  border: 1px solid transparent;
+  border-radius: 99rem;
+  padding: .65rem 1.35rem;
+}
+.eq-primary:hover:enabled { background: #78361f; }
+.eq-primary:disabled { background: #e2dacf; color: #625a52; cursor: default; }
+.eq-shell :is(button, summary, a):focus-visible { outline: 2px solid #89452e; outline-offset: 3px; }
+.eq-guide { border-top: 1px solid #d9d2c7; padding: .9rem 0; }
+.eq-guide summary { cursor: pointer; font-size: .93rem; font-weight: 600; min-height: 1.5rem; }
+.eq-guide p { color: #625a51; max-width: 65ch; margin: .7rem 0 0; }
+.eq-results { display: grid; gap: .85rem; margin: 1.5rem 0; }
+.eq-result-card {
+  background: #f4ede3;
+  border: 1px solid #dfd1c2;
+  border-radius: .85rem;
+  padding: clamp(1rem, 3vw, 1.6rem);
+}
+.eq-result-card h2 {
+  font: normal 500 clamp(1.6rem, 3vw, 2.2rem)/1.12 var(--serif, Georgia, serif);
+  letter-spacing: -.025em;
+  margin: .15rem 0 .5rem;
+}
+.eq-result-card .eq-type { color: #87442d; font-size: .87rem; font-weight: 650; margin: 0; }
+.eq-result-card p { margin: 0 0 .85rem; }
+.eq-profile-link, .eq-rank a { color: #753b28; text-decoration: underline; text-underline-offset: .22em; }
+.eq-profile-link { font-weight: 650; }
+.eq-rank ul { padding: .15rem 0 0; margin: .5rem 0 0; list-style: none; }
+.eq-rank li { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; padding: .48rem 0; }
+.eq-rank li strong { white-space: nowrap; font-size: .92rem; }
+@media (max-width: 34rem) {
+  .eq-choice { padding: .72rem .8rem; gap: .65rem; }
+  .eq-shell .eq-title { font-size: clamp(1.85rem, 7.7vw, 2.45rem); }
+}
+
+.eq-discovery-links{display:flex;gap:.45rem 1rem;flex-wrap:wrap}

@@ -1,0 +1,93 @@
+.nd-life,.nd-pressure{--nd-rule:#d1d6c9;--nd-text:#344b3f;color:var(--ep-ink,#173e35)}
+.nd-pressure{padding-top:clamp(24px,4vw,47px);margin-top:clamp(25px,4vw,43px);border-top:1px solid var(--nd-rule)}
+.nd-pressure-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(18px,4vw,54px);align-items:start}
+.nd-voice,.nd-speech{padding:clamp(18px,2.4vw,30px);border-radius:8px}
+.nd-voice{background:#e8eddf;border-left:3px solid #6d846b}
+.ep-page .nd-voice h3,.ep-page .nd-speech h3,.nd-pressure-notes dt,.nd-response strong,.nd-reflection strong,.nd-week li>strong{font:700 .93rem/1.45 var(--sans,'DM Sans',sans-serif);letter-spacing:0;margin:0 0 .45rem}
+.nd-voice blockquote,.nd-speech blockquote{margin:0;color:#204337;font:500 clamp(1.45rem,2.25vw,1.9rem)/1.22 var(--serif,Georgia,serif);overflow-wrap:anywhere}
+.nd-pressure-notes{margin:0;padding:0}
+.nd-pressure-notes>div+div{margin-top:14px;padding-top:14px;border-top:1px solid var(--nd-rule)}
+.nd-pressure-notes dd,.nd-life .nd-prose,.nd-life .nd-response,.nd-life .nd-explain,.nd-life .nd-reflection{margin:0;color:var(--nd-text);font-size:1rem;line-height:1.62}
+.nd-life .nd-block+.nd-block{margin-top:clamp(30px,5vw,57px)}
+.nd-life .nd-block h2,.nd-pressure h2{margin-bottom:clamp(15px,2vw,24px)}
+.nd-scene-grid,.nd-week{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2.6vw,34px)}
+.nd-scene{border-top:2px solid #ac8b5e;padding-top:14px}
+.nd-scene .nd-response{margin-top:1em}
+.nd-response strong,.nd-reflection strong,.nd-week li>strong{display:block;color:#385743}
+.nd-speech-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,25px)}
+.nd-help{background:#e9eddf;border-left:3px solid #718a71}
+.nd-hurt{background:#f4e9dc;border-left:3px solid #b27555}
+.nd-life .nd-explain{margin-top:12px;max-width:76ch}
+.nd-comparison{border-top:1px solid var(--nd-rule);border-bottom:1px solid var(--nd-rule);padding:clamp(22px,3vw,34px) 0}
+.nd-comparison .nd-prose,.nd-comparison .nd-reflection{max-width:78ch}
+.nd-comparison .nd-prose+.nd-prose{margin-top:.55rem}
+.nd-comparison .nd-reflection{border-left:3px solid #ad8c57;margin:1.1rem 0 .75rem;padding-left:1rem}
+.nd-textlink{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:.2em}
+.nd-week{margin:0;padding:0;list-style:none}
+.nd-week li{border-top:2px solid #8e9e84;padding-top:12px}
+@media(max-width:750px){
+  .nd-scene-grid,.nd-week{grid-template-columns:1fr;gap:21px}
+  .nd-pressure-layout{grid-template-columns:1fr;gap:18px}
+}
+@media(max-width:570px){
+  .nd-speech-grid{grid-template-columns:1fr}
+  .nd-voice blockquote,.nd-speech blockquote{font-size:1.5rem}
+}
+
+.nc-collection,.nc-advice {
+  --nc-ink:#193f34;
+  --nc-text:#364f42;
+  --nc-rule:#d4d7c8;
+}
+.nc-collection {padding:clamp(22px,4vw,48px) 0 clamp(40px,6vw,80px)}
+.nc-cover {
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,85px);align-items:center;
+  padding:clamp(26px,4.7vw,70px);border:1px solid #d5d9c8;border-radius:12px;
+  background:#edf0e4;color:var(--nc-ink);
+}
+.nc-cover-title {min-width:0}
+.nc-cover .nc-ar {width:fit-content;margin:0 0 .45rem;font:400 clamp(1.7rem,2.4vw,2.3rem)/1.5 Georgia,serif;color:#735635}
+.nc-cover h1,.nc-directory h2,.nc-card strong {font-family:var(--serif,Georgia,serif);font-weight:600;letter-spacing:-.035em;line-height:1.04}
+.nc-cover h1 {margin:0;font-size:clamp(2.85rem,5.5vw,5.6rem)}
+.nc-cover h1 em {display:block;font-weight:500}
+.nc-byline {margin:.9rem 0 0;font-weight:600}
+.nc-cover-intro {max-width:49ch}
+.nc-cover-intro p {line-height:1.6;color:var(--nc-text);margin:0 0 .75rem}
+.nc-cover-intro a,.nc-book a,.nc-inline {text-underline-offset:.2em;font-weight:600}
+.nc-cover-intro a,.nc-book a {display:inline-block;padding-block:6px}
+.nc-directory {margin-top:clamp(28px,4.3vw,55px)}
+.nc-directory h2 {margin:0 0 clamp(18px,2.3vw,28px);font-size:clamp(2rem,3.8vw,3.3rem)}
+.nc-list {list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.nc-list li {min-width:0}
+.nc-card {
+  display:grid;grid-template-columns:clamp(50px,5vw,79px) minmax(0,1fr);align-content:center;align-items:center;gap:clamp(10px,1.3vw,22px);
+  height:100%;min-height:110px;padding:clamp(13px,1.5vw,22px);border:1px solid var(--nc-rule);border-radius:8px;
+  text-decoration:none;color:var(--nc-ink);background:#faf9f2;
+}
+.nc-card:hover,.nc-card:focus-visible {border-color:#82957a;background:#edf0e4}
+.nc-card img {width:100%;height:auto;mix-blend-mode:multiply}
+.nc-card-type {font-size:.875rem;color:#59634d;display:block;margin-bottom:.3rem}
+.nc-card strong {display:block;font-size:clamp(1.4rem,2vw,1.9rem)}
+.nc-advice {max-width:1080px}
+.nc-kicker {margin:0 0 .55rem;font-size:.9rem;font-weight:700;color:#79522f}
+.nc-advice .nc-scene {max-width:72ch;margin:.5rem 0 1.4rem;font-size:1.08rem;line-height:1.55;color:var(--nc-text)}
+.nc-spread {display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(18px,3vw,38px);align-items:start}
+.nc-practice,.nc-book {padding:clamp(20px,2.8vw,34px);border-radius:8px}
+.nc-practice {background:#e8eddf;border-left:3px solid #788c6a}
+.nc-book {border:1px solid #d6cbb4;background:#f6f0e2}
+.ep-page .nc-practice h3,.ep-page .nc-book h3,.ep-page .nc-reflect h3 {
+  margin:0 0 .45rem;font:700 1rem/1.45 var(--sans,Arial,sans-serif);letter-spacing:0;
+}
+.ep-page .nc-practice h3:not(:first-child) {margin-top:1.35rem}
+.ep-page .nc-practice p,.ep-page .nc-book p,.ep-page .nc-reflect p {margin:0;color:var(--nc-text);line-height:1.62}
+.ep-page .nc-practice .nc-phrase,.ep-page .nc-book .nc-chapter {color:var(--nc-ink);font:500 clamp(1.5rem,2.7vw,2.1rem)/1.19 var(--serif,Georgia,serif)}
+.ep-page .nc-book .nc-chapter {margin:.6rem 0}
+.nc-book a {margin-top:.45rem}
+.nc-reflect {border-bottom:1px solid var(--nc-rule);padding:clamp(18px,2.5vw,30px) 0 20px;margin:0 0 8px}
+.nc-inline {margin-top:.4rem}
+@media(max-width:930px){.nc-list {grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.nc-cover,.nc-spread {grid-template-columns:1fr}.nc-cover {gap:18px}}
+@media(max-width:530px){
+  .nc-list {grid-template-columns:1fr;gap:9px}
+  .nc-card {min-height:80px;grid-template-columns:55px minmax(0,1fr);gap:14px}
+}

@@ -1,0 +1,1379 @@
+[
+  {
+    "id": 1,
+    "name": "Le perfectionniste",
+    "tagline": "Le souci de bien faire",
+    "motive": "Agir avec droiture et améliorer ce qui peut l’être.",
+    "fear": "Passer à côté de ce qui est juste ou laisser une faute sans réparation.",
+    "strengths": [
+      "Reste fidèle à ses principes",
+      "Repère les détails qui comptent",
+      "Va au bout de ses engagements"
+    ],
+    "pitfalls": [
+      "Se parle durement après une erreur",
+      "Corrige avant d’écouter",
+      "Peine à dire que c’est assez bien"
+    ],
+    "scene": "Au dîner, tu remarques qu’il manque un couvert. Tu le poses aussitôt. Plus tard, tu repenses encore à une remarque un peu sèche que tu as faite en cuisine.",
+    "practice": "Avant de suggérer une correction, nomme une chose qui a bien fonctionné. Observe ce que cela change dans la conversation.",
+    "wings": [
+      "Le calme du 9 peut t’aider à choisir le bon moment pour faire une remarque.",
+      "L’attention du 2 peut te donner envie de montrer le geste à quelqu’un."
+    ],
+    "lines": {
+      "stress": {
+        "to": 4,
+        "text": "Une déception peut prendre toute la place et te donner le sentiment que personne ne comprend tes efforts."
+      },
+      "growth": {
+        "to": 7,
+        "text": "La curiosité peut t’aider à essayer une idée imparfaite, juste pour le plaisir de découvrir."
+      }
+    },
+    "spiritual": {
+      "arabic": "التَّائِبُونَ",
+      "meaning": "Ceux qui se repentent.",
+      "ref": "At-Tawbah · 9, 112",
+      "advice": "Si une parole a blessé quelqu’un, demande pardon à Allah, puis va trouver la personne. Une excuse précise ouvre déjà un chemin de réparation.",
+      "additional": {
+        "ref": "Az-Zumar · 39, 53",
+        "meaning": "Garde espoir en la miséricorde d’Allah.",
+        "url": "https://quran.com/fr/39/53",
+        "arabic": "لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ",
+        "extent": "extrait"
+      },
+      "heart": {
+        "title": "Réparer une parole trop dure",
+        "scene": "En relisant le devoir d’un enfant, tu as dit « Tu ne fais jamais attention ». Le soir, c’est ta propre phrase qui te revient.",
+        "practice": "Demande pardon à Allah en pensant à cette parole précise. Puis retourne auprès de l’enfant. Tu peux dire « J’ai vu une erreur et j’ai parlé comme si elle disait tout de toi. C’était injuste. » Laisse-lui le temps de répondre.",
+        "reminderAr": "أَسْتَغْفِرُ اللَّهَ",
+        "transliteration": "Astaghfiroullâh",
+        "reminder": "Je demande pardon à Allah.",
+        "question": "Quelle part de mon erreur ai-je réparée auprès de la personne concernée ?",
+        "passage": {
+          "label": "Quand le regret ouvre une porte",
+          "summary": "Ibn al-Qayyim décrit un regret qui ramène la personne vers Allah et lui donne l’élan d’accomplir un bien.",
+          "pages": "9–10",
+          "url": "https://ibnalqayim.net/read/al-wabil-al-sayyib/58"
+        }
+      }
+    },
+    "radarAxes": [
+      {
+        "label": "Rigueur",
+        "balanced": 5,
+        "pressure": 5,
+        "example": "Tu relis le message d’invitation et tu corriges l’heure avant de l’envoyer."
+      },
+      {
+        "label": "Minutie excessive",
+        "balanced": 1,
+        "pressure": 5,
+        "example": "Tu reprends la disposition des verres alors que les invités attendent déjà."
+      },
+      {
+        "label": "Droiture",
+        "balanced": 4,
+        "pressure": 3,
+        "example": "Tu reconnais devant les autres que c’est toi qui as oublié un couvert."
+      },
+      {
+        "label": "Autocritique",
+        "balanced": 2,
+        "pressure": 5,
+        "example": "Après le repas, tu te répètes « J’aurais dû y penser » alors que l’oubli a été réparé."
+      },
+      {
+        "label": "Persévérance",
+        "balanced": 4,
+        "pressure": 4,
+        "example": "Tu termines la tâche que tu as acceptée, même quand les autres ont fini."
+      },
+      {
+        "label": "Intransigeance",
+        "balanced": 1,
+        "pressure": 3,
+        "example": "Tu interromps la personne qui met la table pour lui faire refaire le pliage à ta façon."
+      }
+    ],
+    "depth": {
+      "innerVoice": "Si je laisse passer ce détail, qui prendra la peine de le corriger ?",
+      "earlySign": "Tu relis pour la quatrième fois un message pourtant clair et tu t’agaces de la lenteur des autres.",
+      "recovery": "Décide quel détail a une conséquence réelle et à quelle heure tu passeras à autre chose.",
+      "contexts": [
+        {
+          "label": "En couple",
+          "scene": "Ton partenaire cuisine et tu remarques que les légumes sont coupés de travers.",
+          "response": "Avant de toucher au couteau, demande si un coup de main lui serait utile."
+        },
+        {
+          "label": "En famille",
+          "scene": "Un enfant plie son premier tas de linge et tu as déjà tendu la main pour le refaire.",
+          "response": "Laisse-le ranger la pile et demande-lui de te montrer comment il s’y est pris."
+        },
+        {
+          "label": "En équipe",
+          "scene": "À la veille d’une permanence, une affiche indique la mauvaise heure et deux titres sont mal alignés.",
+          "response": "Fais corriger l’heure en priorité et laisse l’équipe décider de la mise en page."
+        }
+      ],
+      "say": "Quel détail te paraît vraiment important ici ?",
+      "avoid": "Avec toi, il y a toujours quelque chose qui ne va pas.",
+      "why": "Une question précise reconnaît ton sens des responsabilités et te laisse choisir le niveau d’exigence adapté.",
+      "similarId": 6,
+      "sharedAction": "Tous deux peuvent contrôler deux fois une réservation.",
+      "difference": "Le 1 cherche souvent à s’assurer que l’engagement a été respecté, tandis que le 6 veut pouvoir compter sur un plan fiable si quelque chose change.",
+      "question": "Si personne ne remarquait l’erreur, qu’est-ce qui me pousserait encore à la corriger ?",
+      "week": [
+        "Repère un « il faut » que tu te dis souvent et écris ce que tu veux protéger.",
+        "Confie une tâche simple en précisant le résultat attendu, puis laisse l’autre choisir sa méthode.",
+        "Reviens sur une petite erreur de la semaine et trouve la phrase que tu aurais dite à un ami dans ta situation."
+      ]
+    },
+    "radarScene": {
+      "balanced": "Au dîner, tu vérifies les horaires et tu répares un oubli sans interrompre la conversation.",
+      "pressure": "Les invités sont en retard. Tu reprends chaque détail du couvert et tu t’en veux pour une erreur déjà corrigée."
+    },
+    "collier": {
+      "title": "Choisir le moment d’un conseil",
+      "scene": "Ton fils te montre le gâteau qu’il vient de décorer. Tu remarques d’abord que le prénom est écrit de travers.",
+      "action": "Regarde ce dont il est fier. S’il te demande un avis, vérifie d’abord ce qu’il aimerait améliorer. S’il voulait simplement partager sa joie, savoure le gâteau avec lui.",
+      "phrase": "Tu as fait les lettres toi-même ! Laquelle t’a donné le plus de mal ?",
+      "reflection": "Ai-je laissé à l’autre le plaisir de me montrer ce qu’il avait fait ?",
+      "chapter": "Le censeur",
+      "page": 84,
+      "idea": "Ibn Hazm décrit un ami dont les remarques peuvent aider parce qu’il sait quand parler. Il raconte aussi combien les reproches répétés deviennent pesants."
+    },
+    "capsule": {
+      "scene": "En relisant le devoir d’un enfant, tu as dit « Tu ne fais jamais attention ». Le soir, c’est ta propre phrase qui te revient.",
+      "dialogue": "Quand j’ai relu ton devoir, je me suis mal exprimé. Est-ce qu’on peut en reparler ?",
+      "practice": "Demande pardon à Allah en pensant à cette parole précise. Puis retourne auprès de l’enfant. Tu peux dire « J’ai vu une erreur et j’ai parlé comme si elle disait tout de toi. C’était injuste. » Laisse-lui le temps de répondre.",
+      "question": "Quelle part de mon erreur ai-je réparée auprès de la personne concernée ?"
+    }
+  },
+  {
+    "id": 2,
+    "name": "L’aidant",
+    "tagline": "L’attention à l’autre",
+    "motive": "Aimer, se sentir aimé et avoir une place dans la vie des autres.",
+    "fear": "Perdre le lien si l’on cesse de rendre service.",
+    "strengths": [
+      "Devine quand quelqu’un a besoin de soutien",
+      "Crée un accueil chaleureux",
+      "Encourage dans les moments difficiles"
+    ],
+    "pitfalls": [
+      "Dit oui même en étant épuisé",
+      "Anticipe une demande qui n’a pas été faite",
+      "Attend en silence un geste en retour"
+    ],
+    "scene": "Tu as servi tout le monde et ton assiette est froide. Un proche propose de t’aider. Ton premier réflexe est de répondre que tout va bien.",
+    "practice": "À la prochaine proposition d’aide, accepte un geste précis. Essaie par exemple « Oui, tu peux m’apporter un verre d’eau. »",
+    "wings": [
+      "Les principes du 1 peuvent te pousser à rendre ton aide régulière et fiable.",
+      "L’élan du 3 peut t’aider à mobiliser du monde autour d’un besoin concret."
+    ],
+    "lines": {
+      "stress": {
+        "to": 8,
+        "text": "À force de porter les autres, tu peux finir par exiger qu’ils suivent tes conseils."
+      },
+      "growth": {
+        "to": 4,
+        "text": "T’accorder un moment à toi peut t’aider à reconnaître ta propre peine ou ton propre désir."
+      }
+    },
+    "spiritual": {
+      "arabic": "الْعَابِدُونَ",
+      "meaning": "Ceux qui adorent Allah.",
+      "ref": "At-Tawbah · 9, 112",
+      "advice": "Garde un moment de prière où tu confies à Allah ce dont tu as besoin, toi aussi. Tu peux commencer simplement par « Seigneur, j’ai besoin de Ton aide. »",
+      "additional": {
+        "ref": "Al-Insân · 76, 9",
+        "meaning": "Nous vous nourrissons pour plaire à Allah, sans attendre de vous récompense ni remerciement.",
+        "url": "https://quran.com/fr/76/9",
+        "arabic": "إِنَّمَا نُطْعِمُكُمْ لِوَجْهِ اللَّهِ لَا نُرِيدُ مِنكُمْ جَزَاءً وَلَا شُكُورًا",
+        "extent": "verset entier"
+      },
+      "heart": {
+        "title": "Offrir un service en toute discrétion",
+        "scene": "Tu as apporté le repas à un proche épuisé. Le soir, en famille, tu sens l’envie de préciser que c’est toi qui as tout préparé.",
+        "practice": "Avant de prendre la parole, reviens à ton intention. Si le repas a soulagé cette personne, ton geste a déjà porté du fruit. Tu peux simplement demander comment elle va aujourd’hui.",
+        "reminderAr": "الْحَمْدُ لِلَّهِ",
+        "transliteration": "Al-hamdoulillâh",
+        "reminder": "La louange appartient à Allah.",
+        "question": "Qu’est-ce que mon aide a rendu plus facile pour l’autre, même si personne ne l’a remarqué ?",
+        "passage": {
+          "label": "Quand le bien accompli nourrit l’orgueil",
+          "summary": "Ibn al-Qayyim observe qu’une personne peut s’attacher au récit de ses bonnes actions au point d’en tirer vanité.",
+          "pages": "9–10",
+          "url": "https://ibnalqayim.net/read/al-wabil-al-sayyib/58"
+        }
+      }
+    },
+    "radarAxes": [
+      {
+        "label": "Attention",
+        "balanced": 5,
+        "pressure": 3,
+        "example": "Tu remarques qu’un proche mange à peine et tu lui demandes comment il va."
+      },
+      {
+        "label": "Aide imposée",
+        "balanced": 2,
+        "pressure": 5,
+        "example": "Tu reprends son assiette pour la remplir avant qu’il ait pu répondre."
+      },
+      {
+        "label": "Générosité",
+        "balanced": 4,
+        "pressure": 4,
+        "example": "Tu proposes de porter un plat et tu précises à quelle heure tu seras disponible."
+      },
+      {
+        "label": "Oubli de soi",
+        "balanced": 2,
+        "pressure": 5,
+        "example": "Tu acceptes de ranger la cuisine alors que ton propre repas est encore sur la table."
+      },
+      {
+        "label": "Encouragement",
+        "balanced": 4,
+        "pressure": 2,
+        "example": "Tu rappelles à ta sœur un moment où son accueil a fait du bien à quelqu’un."
+      },
+      {
+        "label": "Attente de retour",
+        "balanced": 1,
+        "pressure": 3,
+        "example": "Tu comptes les remerciements reçus après la fête et tu gardes ta déception pour toi."
+      }
+    ],
+    "depth": {
+      "innerVoice": "J’ai vu que ça lui pesait et j’aimerais qu’il sache qu’il peut compter sur moi.",
+      "earlySign": "Tu acceptes un service, puis tu comptes en silence les fois où personne n’a pensé à toi.",
+      "recovery": "Fais une pause et formule le besoin qui se cache derrière ton oui avant de confirmer l’engagement.",
+      "contexts": [
+        {
+          "label": "En couple",
+          "scene": "Ton partenaire rentre soucieux et tu as déjà pris son téléphone pour régler le problème.",
+          "response": "Demande-lui s’il préfère être écouté, recevoir un conseil ou rester un moment tranquille."
+        },
+        {
+          "label": "En famille",
+          "scene": "Tu proposes d’héberger tout le monde pour le week-end alors que tu es épuisé.",
+          "response": "Dis combien de personnes tu peux accueillir et demande à quelqu’un de prendre le petit déjeuner en charge."
+        },
+        {
+          "label": "En équipe",
+          "scene": "Tu reprends les tâches d’une collègue absente et ton propre travail s’accumule.",
+          "response": "Propose une aide délimitée dans le temps et indique quelle tâche doit être redistribuée."
+        }
+      ],
+      "say": "Et toi, qu’est-ce qui te ferait du bien cette semaine ?",
+      "avoid": "Heureusement que tu es toujours disponible pour tout le monde.",
+      "why": "Être invité à exprimer un besoin permet de vérifier que le lien tient aussi quand tu reçois.",
+      "similarId": 9,
+      "sharedAction": "Tous deux peuvent céder leur place à table.",
+      "difference": "Le 2 peut guetter le besoin d’un invité et la chaleur du lien créé par son geste, tandis que le 9 peut surtout souhaiter que chacun s’installe sans friction.",
+      "question": "Si l’on me disait que mon aide est inutile aujourd’hui, qu’aimerais-je tout de même partager avec cette personne ?",
+      "week": [
+        "Avant d’offrir ton aide, demande à une personne ce qui lui serait réellement utile.",
+        "Confie à un proche une petite envie qui ne concerne que toi.",
+        "Décline un service qui te dépasse et propose un autre moment pour être ensemble."
+      ]
+    },
+    "radarScene": {
+      "balanced": "À table, tu remarques qui aurait besoin d’aide. Tu proposes un service et tu te gardes une assiette.",
+      "pressure": "Tout le monde te sollicite. Tu sers avant de demander, tu manges froid et tu espères que quelqu’un le remarquera."
+    },
+    "collier": {
+      "title": "Demander quelle aide ferait du bien",
+      "scene": "Ta sœur t’écrit que son déménagement l’épuise. Tu es déjà en train de chercher une camionnette alors qu’elle voulait peut-être juste souffler.",
+      "action": "Demande-lui quel moment de la journée lui pèse. Propose une aide précise que tu peux vraiment donner, puis laisse-lui le choix.",
+      "phrase": "Samedi, je peux t’apporter le déjeuner. Ça te soulagerait, ou tu préférerais qu’on s’appelle ce soir ?",
+      "reflection": "Qu’ai-je appris de sa réponse que je n’aurais pas pu deviner ?",
+      "chapter": "L’ami secourable",
+      "page": 86,
+      "idea": "Ibn Hazm fait le portrait de l’ami qui sait trouver les mots et agit discrètement pour soutenir la personne qui se confie."
+    },
+    "capsule": {
+      "scene": "Tu as apporté le repas à un proche épuisé. Le soir, en famille, tu sens l’envie de préciser que c’est toi qui as tout préparé.",
+      "dialogue": "Comment s’est passée ta soirée ? Est-ce que le repas t’a permis de te reposer ?",
+      "practice": "Avant de prendre la parole, reviens à ton intention. Si le repas a soulagé cette personne, ton geste a déjà porté du fruit. Tu peux simplement demander comment elle va aujourd’hui.",
+      "question": "Qu’est-ce que mon aide a rendu plus facile pour l’autre, même si personne ne l’a remarqué ?"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Le battant",
+    "tagline": "L’élan de réussir",
+    "motive": "Accomplir quelque chose qui compte et sentir que sa contribution a de la valeur.",
+    "fear": "Perdre sa valeur aux yeux des autres après un échec.",
+    "strengths": [
+      "Transforme une idée en action",
+      "Donne de l’élan à une équipe",
+      "S’adapte pour atteindre un objectif"
+    ],
+    "pitfalls": [
+      "Cache sa fatigue derrière l’efficacité",
+      "Se définit par ses résultats",
+      "Enchaîne les projets sans savourer l’arrivée"
+    ],
+    "scene": "La salle se vide après une belle fête. Quelqu’un te félicite. Tu réponds déjà en parlant de l’édition suivante, alors qu’un bénévole termine seul la vaisselle.",
+    "practice": "Après une réussite, accorde cinq minutes à quelqu’un qui y a contribué. Demande-lui comment il a vécu ce moment.",
+    "wings": [
+      "La chaleur du 2 peut t’amener à mettre ton énergie au service d’une personne.",
+      "La sensibilité du 4 peut donner à ce que tu réalises une touche très personnelle."
+    ],
+    "lines": {
+      "stress": {
+        "to": 9,
+        "text": "Quand l’effort devient trop lourd, tu peux repousser une conversation ou te perdre dans des tâches faciles."
+      },
+      "growth": {
+        "to": 6,
+        "text": "En partageant tes doutes et les responsabilités, tu peux découvrir la force d’une équipe de confiance."
+      }
+    },
+    "spiritual": {
+      "arabic": "الْحَامِدُونَ",
+      "meaning": "Ceux qui louent Allah.",
+      "ref": "At-Tawbah · 9, 112",
+      "advice": "Après un projet réussi, prends le temps de dire « Al-hamdoulillâh ». Remercie aussi la personne dont le travail discret a rendu cette réussite possible.",
+      "additional": {
+        "ref": "An-Najm · 53, 39",
+        "meaning": "À l’être humain revient le fruit de ses efforts.",
+        "url": "https://quran.com/fr/53/39",
+        "arabic": "وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ",
+        "extent": "verset entier"
+      },
+      "heart": {
+        "title": "Remercier après une réussite",
+        "scene": "Une collecte se termine bien. Les messages te félicitent pour l’organisation. En rangeant, tu croises la personne qui a passé la soirée à laver les plats.",
+        "practice": "Nomme devant Allah un bienfait qui a rendu cette soirée possible. Va ensuite voir cette personne, remercie-la pour ce qu’elle a fait et prends le torchon à ses côtés.",
+        "reminderAr": "الْحَمْدُ لِلَّهِ",
+        "transliteration": "Al-hamdoulillâh",
+        "reminder": "La louange appartient à Allah.",
+        "question": "À qui ai-je témoigné ma gratitude une fois les applaudissements terminés ?",
+        "passage": {
+          "label": "Les trois gestes de la gratitude",
+          "summary": "Ibn al-Qayyim décrit une gratitude qui commence par reconnaître le don, se dit à voix haute et engage la manière dont on emploie ce qu’on a reçu.",
+          "pages": "5–6",
+          "url": "https://ibnalqayim.net/read/al-wabil-al-sayyib/54"
+        }
+      }
+    },
+    "radarAxes": [
+      {
+        "label": "Initiative",
+        "balanced": 4,
+        "pressure": 5,
+        "example": "Quand une fête s’improvise, tu trouves une salle et proposes une première date."
+      },
+      {
+        "label": "Précipitation",
+        "balanced": 2,
+        "pressure": 4,
+        "example": "Avant la fin de la soirée, tu annonces déjà le prochain événement."
+      },
+      {
+        "label": "Mobilisation",
+        "balanced": 5,
+        "pressure": 3,
+        "example": "Tu demandes à chacun ce qu’il aime faire, puis tu répartis les rôles pour que le projet avance."
+      },
+      {
+        "label": "Course au résultat",
+        "balanced": 1,
+        "pressure": 5,
+        "example": "Après la fête, tu demandes d’abord combien de personnes sont venues, même si un proche veut te parler de sa soirée."
+      },
+      {
+        "label": "Adaptabilité",
+        "balanced": 4,
+        "pressure": 2,
+        "example": "Quand la salle change, tu simplifies le programme pour qu’il reste réalisable."
+      },
+      {
+        "label": "Fatigue masquée",
+        "balanced": 2,
+        "pressure": 4,
+        "example": "Tu réponds « Ça va, je gère » en acceptant une dernière tâche alors que tu es épuisé."
+      }
+    ],
+    "depth": {
+      "innerVoice": "J’aimerais qu’on voie que mon travail a servi à quelque chose.",
+      "earlySign": "En racontant ta journée, tu énumères ce que tu as terminé alors qu’un échec ou une fatigue te reste sur le cœur.",
+      "recovery": "Dis à une personne de confiance ce qui t’a coûté le plus aujourd’hui et laisse-lui le temps de répondre.",
+      "contexts": [
+        {
+          "label": "En couple",
+          "scene": "Ton partenaire parle d’une journée difficile et tu lui proposes déjà un plan en cinq étapes.",
+          "response": "Pose le téléphone et demande-lui quel moment de la journée a été le plus lourd."
+        },
+        {
+          "label": "En famille",
+          "scene": "Après un match perdu, tu prépares déjà le prochain entraînement de ton enfant.",
+          "response": "Demande-lui ce qu’il a aimé pendant le match avant de discuter du score."
+        },
+        {
+          "label": "En équipe",
+          "scene": "Tu présentes un événement réussi et la personne qui a résolu le problème de dernière minute reste au fond de la salle.",
+          "response": "Invite-la à raconter elle-même ce qu’elle a fait et comment elle l’a vécu."
+        }
+      ],
+      "say": "Qu’est-ce qui t’a fait plaisir dans ce projet, même si personne ne l’a remarqué ?",
+      "avoid": "Alors, c’est quoi ta prochaine réussite ?",
+      "why": "Accueillir ton expérience derrière le résultat te donne de la place pour parler autant des joies que des déceptions.",
+      "similarId": 7,
+      "sharedAction": "Tous deux peuvent lancer plusieurs projets en un mois.",
+      "difference": "Le 3 peut choisir l’occasion qui lui permettra de réussir quelque chose de visible, tandis que le 7 peut être attiré par l’expérience nouvelle et les possibilités qu’elle ouvre.",
+      "question": "Si ce projet restait anonyme, quelle partie aurais-je encore envie de réaliser ?",
+      "week": [
+        "À la fin d’une journée, note un moment dont tu es content même s’il ne produit rien de mesurable.",
+        "Raconte à un proche un essai qui a échoué et ce que tu y as appris.",
+        "Réserve une demi-heure à une activité que tu peux aimer sans l’améliorer ni la montrer."
+      ]
+    },
+    "radarScene": {
+      "balanced": "À la fête de famille, tu trouves une solution quand la salle change et tu donnes à chacun un rôle qui lui plaît.",
+      "pressure": "Le programme prend du retard. Tu accélères, tu caches ta fatigue et tu regardes surtout combien de personnes sont venues."
+    },
+    "collier": {
+      "title": "Écouter la journée avant le résultat",
+      "scene": "Ta partenaire rentre d’un entretien. Tu demandes « Alors, c’est bon ? » et tu la vois hésiter avant de répondre.",
+      "action": "Pose ton téléphone. Demande-lui de te raconter un moment de l’entretien, puis laisse-la finir. Reprends un détail de son récit pour lui montrer ce que tu as entendu.",
+      "phrase": "Tu m’as parlé du silence après ta réponse. Comment tu l’as vécu ?",
+      "reflection": "Quel détail de sa journée m’aurait échappé si j’avais juste demandé le résultat ?",
+      "chapter": "Des signes de l’amour",
+      "page": 32,
+      "idea": "Parmi les signes de l’attachement, Ibn Hazm remarque la façon dont on prête attention à la parole d’une personne aimée, même au milieu d’une assemblée."
+    },
+    "capsule": {
+      "scene": "Ta famille vient d’organiser une collecte. Les messages te félicitent pour l’organisation. En rangeant, tu croises la personne qui a passé la soirée à laver les plats.",
+      "dialogue": "Tu es resté à la vaisselle toute la soirée. Merci. Donne-moi un torchon !",
+      "practice": "Nomme devant Allah un bienfait qui a rendu cette soirée possible. Va ensuite voir cette personne, remercie-la pour ce qu’elle a fait et prends le torchon à ses côtés.",
+      "question": "À qui ai-je témoigné ma gratitude une fois les applaudissements terminés ?"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Le sensible",
+    "tagline": "La recherche d’authenticité",
+    "motive": "Se sentir compris et donner une forme fidèle à ce que l’on vit.",
+    "fear": "Perdre son identité ou passer inaperçu dans ce qui compte le plus.",
+    "strengths": [
+      "Trouve les mots pour une émotion",
+      "Apporte un regard personnel",
+      "Accueille la peine sans la minimiser"
+    ],
+    "pitfalls": [
+      "Se compare à ce qui semble manquer",
+      "Prend un silence très à cœur",
+      "Attend de se sentir inspiré pour commencer"
+    ],
+    "scene": "Tout le monde dit que la soirée était parfaite. Toi, tu penses à l’ami resté silencieux et à la chanson qui a changé l’atmosphère de la pièce.",
+    "practice": "Quand une émotion devient intense, écris ce que tu ressens, puis un fait que tu as observé. Laisse une place aux deux.",
+    "wings": [
+      "Le sens du résultat du 3 peut t’aider à partager une création avec un public.",
+      "Le recul du 5 peut te donner le goût d’explorer une émotion en solitaire."
+    ],
+    "lines": {
+      "stress": {
+        "to": 2,
+        "text": "Le besoin d’être rassuré peut t’amener à beaucoup donner pour retenir l’attention d’un proche."
+      },
+      "growth": {
+        "to": 1,
+        "text": "Un petit rendez-vous régulier avec ton projet peut donner une forme durable à ton inspiration."
+      }
+    },
+    "spiritual": {
+      "arabic": "السَّاجِدُونَ",
+      "meaning": "Ceux qui se prosternent.",
+      "ref": "At-Tawbah · 9, 112",
+      "advice": "Dans le sujūd, apporte à Allah ta joie ou ta peine telle qu’elle est. Tu peux aussi rester un instant avec ce que tu éprouves quand les mots te manquent.",
+      "additional": {
+        "ref": "Yûsuf · 12, 86",
+        "meaning": "C’est à Allah que je confie ma détresse et ma tristesse.",
+        "url": "https://quran.com/fr/12/86",
+        "arabic": "إِنَّمَا أَشْكُو بَثِّي وَحُزْنِي إِلَى اللَّهِ",
+        "extent": "extrait"
+      },
+      "heart": {
+        "title": "Accueillir la joie d’un autre",
+        "scene": "Une amie annonce une bonne nouvelle que tu espères aussi pour toi. Tu es heureux pour elle et, en même temps, un peu triste pour toi.",
+        "practice": "Confie à Allah les deux sentiments. Rappelle-toi un bien précis que tu as reçu aujourd’hui. Puis envoie à ton amie quelques mots qui lui laissent toute la place de raconter sa joie.",
+        "reminderAr": "الْحَمْدُ لِلَّهِ",
+        "transliteration": "Al-hamdoulillâh",
+        "reminder": "La louange appartient à Allah.",
+        "question": "Quel bien ai-je pu reconnaître dans ma journée tout en accueillant celui de mon amie ?",
+        "passage": {
+          "label": "Reconnaître le bienfait en son cœur",
+          "summary": "Dans l’introduction, Ibn al-Qayyim place la reconnaissance intérieure du bienfait au commencement de la gratitude.",
+          "pages": "5–6",
+          "url": "https://ibnalqayim.net/read/al-wabil-al-sayyib/54"
+        }
+      }
+    },
+    "radarAxes": [
+      {
+        "label": "Sensibilité",
+        "balanced": 4,
+        "pressure": 5,
+        "example": "Tu mets des mots sur l’émotion que la chanson préférée de ton grand-père a réveillée à table."
+      },
+      {
+        "label": "Susceptibilité",
+        "balanced": 2,
+        "pressure": 4,
+        "example": "Tu relis plusieurs fois une réponse très courte en te demandant si tu as déplu."
+      },
+      {
+        "label": "Originalité",
+        "balanced": 5,
+        "pressure": 3,
+        "example": "Tu enregistres un souvenir de famille pour offrir un cadeau très personnel."
+      },
+      {
+        "label": "Comparaison",
+        "balanced": 2,
+        "pressure": 5,
+        "example": "En voyant le cadeau d’un autre, tu retires le tien parce qu’il te paraît soudain trop simple."
+      },
+      {
+        "label": "Expression sincère",
+        "balanced": 4,
+        "pressure": 2,
+        "example": "Tu dis à ton frère pourquoi son message t’a touché, avec les mots qui te viennent."
+      },
+      {
+        "label": "Silence par peur",
+        "balanced": 1,
+        "pressure": 4,
+        "example": "Tu retiens le message que tu aimerais envoyer parce que tes mots te paraissent encore maladroits."
+      }
+    ],
+    "depth": {
+      "innerVoice": "J’aimerais que tu comprennes ce que ce moment représente pour moi.",
+      "earlySign": "Tu repenses longtemps à un mot maladroit, en oubliant les autres gestes de la journée.",
+      "recovery": "Dis avec tes mots ce que tu as ressenti et demande à l’autre ce qu’il essayait de dire.",
+      "contexts": [
+        {
+          "label": "En couple",
+          "scene": "Ton partenaire a préparé un cadeau pratique alors que tu espérais un souvenir personnel.",
+          "response": "Raconte pourquoi un petit mot écrit compte pour toi et demande ce qui lui a fait choisir ce cadeau."
+        },
+        {
+          "label": "En famille",
+          "scene": "Sur une photo de famille, tout le monde sourit et tu te souviens surtout de la personne absente.",
+          "response": "Propose de raconter ensemble un souvenir heureux de cette personne."
+        },
+        {
+          "label": "En équipe",
+          "scene": "Le groupe retient une affiche plus simple que ta proposition et tu te sens personnellement écarté.",
+          "response": "Demande quel besoin a guidé le choix et propose un détail qui conserve l’esprit du projet."
+        }
+      ],
+      "say": "Quel détail aimerais-tu que je comprenne mieux ?",
+      "avoid": "Tu en fais toute une histoire pour si peu.",
+      "why": "Une écoute précise te donne une chance de te sentir compris et de revenir ensuite à la situation concrète.",
+      "similarId": 2,
+      "sharedAction": "Tous deux peuvent rester auprès d’un ami en larmes longtemps après le départ des autres.",
+      "difference": "Le 4 peut vouloir que la peine de son ami soit reconnue dans toute sa singularité, tandis que le 2 s’attache souvent à découvrir quel soutien offrir pour rester présent dans sa vie.",
+      "question": "Quand je me sens incompris, ai-je déjà dit clairement ce que j’espérais de l’autre ?",
+      "week": [
+        "Décris un moment ordinaire de ta journée avec trois détails que tu as aimés.",
+        "Fais dix minutes d’une activité créative, même si l’inspiration tarde.",
+        "Partage un ressenti en formulant aussi une demande concrète que ton proche peut accepter ou discuter."
+      ]
+    },
+    "radarScene": {
+      "balanced": "Pour un anniversaire, tu offres un souvenir enregistré. Tu expliques ce qui t’a touché en le préparant.",
+      "pressure": "Un autre cadeau reçoit des applaudissements. Tu compares le tien, tu hésites à l’offrir et tu relis les messages reçus."
+    },
+    "collier": {
+      "title": "Reconnaître un geste d’amour ordinaire",
+      "scene": "Tu aurais aimé un grand mot pour ton anniversaire. Le lendemain matin, ton conjoint pense encore à réchauffer ta tasse avant de te servir le café.",
+      "action": "Repère un geste discret qui revient souvent. Dis précisément ce que tu y reçois. Si les mots te manquent encore, tu peux aussi en faire la demande.",
+      "phrase": "Quand je trouve ma tasse déjà chaude, je sais que tu as pensé à moi avant que je me lève. Ça me touche.",
+      "reflection": "Quel petit geste ai-je fini par croire banal alors qu’il me fait du bien ?",
+      "chapter": "Ceux qui ne s’éprennent qu’au fil du temps",
+      "page": 51,
+      "idea": "Ibn Hazm raconte des attachements qui grandissent à mesure que l’on connaît l’autre et que l’on partage du temps avec lui."
+    },
+    "capsule": {
+      "scene": "Ta cousine annonce une bonne nouvelle que tu espères aussi pour toi. Tu es heureux pour elle et, en même temps, un peu triste pour toi.",
+      "dialogue": "Raconte-moi comment tu as appris la nouvelle. J’aimerais partager ce moment avec toi.",
+      "practice": "Confie à Allah les deux sentiments. Rappelle-toi un bien précis que tu as reçu aujourd’hui. Puis envoie à ta cousine quelques mots qui lui laissent toute la place de raconter sa joie.",
+      "question": "Quel bien ai-je pu reconnaître dans ma journée tout en accueillant celui de ma cousine ?"
+    }
+  },
+  {
+    "id": 5,
+    "name": "L’observateur",
+    "tagline": "Le plaisir de comprendre",
+    "motive": "Comprendre par soi-même et disposer du temps nécessaire pour se préparer.",
+    "fear": "Se retrouver démuni ou envahi par des demandes.",
+    "strengths": [
+      "Examine une question en profondeur",
+      "Observe avant de conclure",
+      "Explique un mécanisme avec précision"
+    ],
+    "pitfalls": [
+      "Garde ses idées trop longtemps pour soi",
+      "Se retire sans prévenir",
+      "Repousse le premier essai en cherchant encore"
+    ],
+    "scene": "Une panne interrompt le film en famille. Tu veux d’abord comprendre le branchement. Pendant que tu réfléchis en silence, on se demande si tu as entendu la question.",
+    "practice": "Partage une piste en précisant « Je dois encore la vérifier ». Tu peux contribuer avant d’avoir la réponse complète.",
+    "wings": [
+      "La sensibilité du 4 peut nourrir une manière originale de regarder un sujet.",
+      "La prudence du 6 peut te donner le goût de vérifier tes hypothèses avec quelqu’un."
+    ],
+    "lines": {
+      "stress": {
+        "to": 7,
+        "text": "Sous la pression, multiplier les onglets et les pistes peut t’éloigner de ta question de départ."
+      },
+      "growth": {
+        "to": 8,
+        "text": "Prendre position ou tenter un premier geste peut transformer ta compréhension en aide concrète."
+      }
+    },
+    "spiritual": {
+      "arabic": "الرَّاكِعُونَ",
+      "meaning": "Ceux qui s’inclinent en prière.",
+      "ref": "At-Tawbah · 9, 112",
+      "advice": "Lors du rukūʿ, laisse l’inclinaison exprimer ta confiance en Allah. Une question peut rester ouverte pendant que ton corps entre dans la prière.",
+      "additional": {
+        "ref": "Tâ-Hâ · 20, 114",
+        "meaning": "Dis « Seigneur, fais-moi grandir en savoir. »",
+        "url": "https://quran.com/fr/20/114",
+        "arabic": "وَقُل رَّبِّ زِدْنِي عِلْمًا",
+        "extent": "extrait"
+      },
+      "heart": {
+        "title": "S’arrêter sur les mots de la prière",
+        "scene": "Tu viens de lire une belle explication de la Fātiḥa. À la prière suivante, ton esprit repart vers les pages que tu pensais lire ensuite.",
+        "practice": "Avant de commencer, choisis un mot de la sourate dont tu connais le sens. Lorsque tu arrives à ce mot dans ta récitation, prête attention à ce que tu dis à Allah. Après la prière, prends le temps de t’en souvenir.",
+        "reminderAr": "رَبِّ الْعَالَمِينَ",
+        "transliteration": "Rabbi l-‘âlamîn",
+        "reminder": "Seigneur des mondes. Extrait de la Fātiḥa (1, 2).",
+        "question": "Quel mot de ma prière ai-je vraiment entendu aujourd’hui ?",
+        "passage": {
+          "label": "La présence du cœur dans la prière",
+          "summary": "Ibn al-Qayyim présente l’attention intérieure comme ce qui anime la prière. Il relie la valeur d’un acte à la foi, à l’amour et à la sincérité qui l’accompagnent.",
+          "pages": "17–18",
+          "url": "https://ibnalqayim.net/read/al-wabil-al-sayyib/66"
+        }
+      }
+    },
+    "radarAxes": [
+      {
+        "label": "Analyse",
+        "balanced": 5,
+        "pressure": 5,
+        "example": "Tu regardes comment le câble est branché et tu vérifies une hypothèse à la fois."
+      },
+      {
+        "label": "Analyse prolongée",
+        "balanced": 2,
+        "pressure": 4,
+        "example": "Tu compares encore deux notices alors qu’un essai simple permettrait de trancher."
+      },
+      {
+        "label": "Recul",
+        "balanced": 3,
+        "pressure": 5,
+        "example": "Tu demandes un instant pour réfléchir et tu précises quand tu reprendras la conversation."
+      },
+      {
+        "label": "Retrait",
+        "balanced": 1,
+        "pressure": 5,
+        "example": "Tu quittes la pièce avec la notice et le reste de la famille ignore si tu vas revenir."
+      },
+      {
+        "label": "Précision",
+        "balanced": 5,
+        "pressure": 3,
+        "example": "Tu expliques en deux phrases quel branchement a interrompu le film."
+      },
+      {
+        "label": "Idées retenues",
+        "balanced": 2,
+        "pressure": 4,
+        "example": "Tu as repéré un branchement à vérifier et tu gardes ton idée pour toi jusqu’à en être tout à fait sûr."
+      }
+    ],
+    "depth": {
+      "innerVoice": "Si j’ai un moment pour comprendre comment ça fonctionne, je pourrai vraiment contribuer.",
+      "earlySign": "Tu ouvres une nouvelle source d’information au moment précis où il faudrait partager une première réponse.",
+      "recovery": "Choisis ce que tu sais déjà assez bien pour le montrer en deux minutes, puis fixe la prochaine chose à vérifier.",
+      "contexts": [
+        {
+          "label": "En couple",
+          "scene": "Ton partenaire souhaite parler d’un déménagement au moment où tu rentres d’une longue journée.",
+          "response": "Dis que tu as besoin de vingt minutes au calme et propose une heure précise pour reprendre la discussion."
+        },
+        {
+          "label": "En famille",
+          "scene": "À table, on te demande ton avis sur un achat et tu te perds dans les caractéristiques techniques.",
+          "response": "Demande d’abord à quoi servira l’objet puis donne une recommandation et sa principale limite."
+        },
+        {
+          "label": "En équipe",
+          "scene": "Tu as repéré une anomalie dans un planning et tu veux encore en vérifier toutes les causes.",
+          "response": "Signale tout de suite le créneau concerné et précise ce que tu examines encore."
+        }
+      ],
+      "say": "Je peux te donner le sujet maintenant et on en reparle dans une heure.",
+      "avoid": "Allez, réponds tout de suite, ce n’est quand même pas compliqué.",
+      "why": "Un délai convenu rend la demande prévisible et facilite ton retour dans l’échange.",
+      "similarId": 6,
+      "sharedAction": "Tous deux peuvent lire les avis et les notices avant d’acheter un appareil.",
+      "difference": "Le 5 cherche souvent à comprendre assez pour se débrouiller seul, tandis que le 6 veut surtout savoir si l’appareil et le service après-vente seront fiables.",
+      "question": "À partir de quel moment une nouvelle information changerait-elle vraiment ma décision ?",
+      "week": [
+        "Choisis une question que tu peux résoudre par un petit essai pratique.",
+        "Explique une idée à un proche en deux phrases puis laisse-le poser la prochaine question.",
+        "Quand tu as besoin de t’isoler, annonce aussi le moment où tu reviendras vers l’autre."
+      ]
+    },
+    "radarScene": {
+      "balanced": "Quand le film s’interrompt, tu vérifies un câble et tu expliques à la famille ce que tu as trouvé.",
+      "pressure": "Tout le monde attend. Tu t’isoles avec la notice et tu remets à plus tard un essai que vous auriez pu faire ensemble."
+    },
+    "collier": {
+      "title": "Envoyer le petit mot que tu gardes en tête",
+      "scene": "Un ami t’a accompagné à un rendez-vous. Tu lui es reconnaissant, mais le grand message que tu voulais lui écrire reste en brouillon.",
+      "action": "Envoie deux phrases aujourd’hui. Rappelle un détail dont tu te souviens, puis dis ce que sa présence a changé pour toi.",
+      "phrase": "Je repense à notre café dans la salle d’attente. Grâce à toi, cette heure m’a paru moins longue.",
+      "reflection": "Quel sentiment ai-je enfin rendu visible à quelqu’un ?",
+      "chapter": "La correspondance épistolaire",
+      "page": 64,
+      "idea": "Dans ce chapitre, la lettre donne aux sentiments une forme que leur destinataire peut garder et relire, même quand les deux personnes peuvent se voir."
+    },
+    "capsule": {
+      "scene": "Avec ton frère, tu viens de lire une explication de la Fātiḥa. Quand vous priez ensemble, ton esprit repart vers les pages que tu pensais lire ensuite.",
+      "dialogue": "On vient de lire le sens de ce verset. Après la prière, j’aimerais savoir quel mot t’a marqué.",
+      "practice": "Avant de commencer, choisis un mot de la sourate dont tu connais le sens. Lorsque tu arrives à ce mot dans ta récitation, prête attention à ce que tu dis à Allah. Après la prière, prends le temps de t’en souvenir.",
+      "question": "Quel mot de ma prière ai-je vraiment entendu aujourd’hui ?"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Le loyal",
+    "tagline": "Le besoin de confiance",
+    "motive": "Savoir sur qui compter et bâtir des engagements fiables.",
+    "fear": "Devoir affronter seul un risque que l’on n’a pas vu venir.",
+    "strengths": [
+      "Prévoit ce que l’équipe a oublié",
+      "Reste présent quand les choses se compliquent",
+      "Pose des questions qui protègent le groupe"
+    ],
+    "pitfalls": [
+      "Tourne longtemps autour d’un doute",
+      "Cherche plusieurs confirmations",
+      "Interprète vite un imprévu comme une menace"
+    ],
+    "scene": "Avant une sortie, tu vérifies la météo et tu prends le numéro de quelqu’un sur place. Si un message reste sans réponse, plusieurs scénarios te viennent aussitôt.",
+    "practice": "Devant une inquiétude, note un fait vérifié, une supposition et une décision assez petite pour être prise aujourd’hui.",
+    "wings": [
+      "L’esprit d’analyse du 5 peut t’inciter à examiner les faits avant de t’engager.",
+      "L’élan du 7 peut t’aider à imaginer une solution de rechange avec humour."
+    ],
+    "lines": {
+      "stress": {
+        "to": 3,
+        "text": "Tu peux te mettre à en faire toujours plus pour prouver que l’on peut compter sur toi."
+      },
+      "growth": {
+        "to": 9,
+        "text": "Retrouver un rythme calme peut t’aider à décider malgré une part d’incertitude."
+      }
+    },
+    "spiritual": {
+      "arabic": "وَالْحَافِظُونَ لِحُدُودِ اللَّهِ",
+      "meaning": "Ceux qui veillent aux limites fixées par Allah.",
+      "ref": "At-Tawbah · 9, 112",
+      "advice": "Si ton groupe te pousse à trahir une confidence, souviens-toi de la parole donnée. Ta loyauté peut prendre la forme d’un refus calme.",
+      "additional": {
+        "ref": "Âl ‘Imrân · 3, 159",
+        "meaning": "Consulte-les dans la décision. Quand tu t’es décidé, place ta confiance en Allah.",
+        "url": "https://quran.com/fr/3/159",
+        "arabic": "وَشَاوِرْهُمْ فِي الْأَمْرِ ۖ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى اللَّهِ",
+        "extent": "extrait"
+      },
+      "heart": {
+        "title": "Confier ce qui reste incertain",
+        "scene": "Un proche doit te rappeler demain. Tu as déjà laissé un message, mais ton esprit invente un nouveau scénario chaque fois que tu regardes l’écran.",
+        "practice": "Pendant un moment de calme, nomme devant Allah ce qui t’inquiète. Identifie la prochaine chose utile que tu peux réellement faire. En attendant, rends ton attention à la personne avec qui tu passes la soirée.",
+        "reminderAr": "حَسْبِيَ اللَّهُ",
+        "transliteration": "Hasbiya Llâh",
+        "reminder": "Allah me suffit.",
+        "question": "Qu’ai-je pu confier à Allah, et de quoi ai-je pu m’occuper aujourd’hui ?",
+        "passage": {
+          "label": "Rassembler une attention dispersée",
+          "summary": "Ibn al-Qayyim décrit le rappel d’Allah comme un moyen de réunir ce que les préoccupations dispersent dans le cœur et dans la volonté.",
+          "pages": "155–156",
+          "url": "https://ibnalqayim.net/read/al-wabil-al-sayyib/204"
+        }
+      }
+    },
+    "radarAxes": [
+      {
+        "label": "Anticipation",
+        "balanced": 5,
+        "pressure": 5,
+        "example": "Avant la sortie, tu repères un abri et tu proposes à la famille un rendez-vous en cas de pluie."
+      },
+      {
+        "label": "Inquiétude",
+        "balanced": 2,
+        "pressure": 4,
+        "example": "Un proche répond en retard et tu imagines déjà qu’il lui est arrivé quelque chose."
+      },
+      {
+        "label": "Fiabilité",
+        "balanced": 5,
+        "pressure": 4,
+        "example": "Tu tiens la promesse de rester avec un proche quand le programme se complique."
+      },
+      {
+        "label": "Doute persistant",
+        "balanced": 1,
+        "pressure": 4,
+        "example": "Après un changement convenu ensemble, tu reviens plusieurs fois sur la même décision."
+      },
+      {
+        "label": "Vérification",
+        "balanced": 3,
+        "pressure": 5,
+        "example": "Tu demandes l’adresse exacte au responsable de la sortie pour éviter un malentendu."
+      },
+      {
+        "label": "Besoin d’aval",
+        "balanced": 1,
+        "pressure": 5,
+        "example": "Même après sa réponse, tu redemandes la même confirmation à trois autres personnes pour être rassuré."
+      }
+    ],
+    "depth": {
+      "innerVoice": "Avant de dire oui, j’aimerais savoir sur qui on pourra compter si le plan change.",
+      "earlySign": "Plusieurs personnes t’ont donné la même réponse et tu sens l’envie d’en consulter encore une.",
+      "recovery": "Identifie le renseignement qui pourrait réellement changer ta décision et choisis une seule personne pour le vérifier.",
+      "contexts": [
+        {
+          "label": "En couple",
+          "scene": "Ton partenaire propose un trajet improvisé et tu imagines déjà une panne en chemin.",
+          "response": "Convenez ensemble d’un point de repli, puis choisissez l’heure de départ."
+        },
+        {
+          "label": "En famille",
+          "scene": "Un proche tarde à répondre au message qui organise la sortie de dimanche.",
+          "response": "Fixe une heure pour le relancer et garde d’ici là les autres explications possibles en tête."
+        },
+        {
+          "label": "En équipe",
+          "scene": "Un responsable annonce un nouveau planning sans préciser qui assure l’ouverture.",
+          "response": "Pose la question de la clé et inscris la réponse à un endroit accessible à toute l’équipe."
+        }
+      ],
+      "say": "Voilà ce qui est confirmé et je te préviens demain si le reste change.",
+      "avoid": "Arrête de t’inquiéter et fais-moi confiance.",
+      "why": "Une parole précise et tenue nourrit la confiance que les demandes pressantes ne suffisent pas à créer.",
+      "similarId": 1,
+      "sharedAction": "Tous deux peuvent signaler une incohérence dans une liste de consignes.",
+      "difference": "Le 6 peut vouloir éviter qu’un équipier se retrouve seul devant l’imprévu, tandis que le 1 tient souvent à clarifier ce qu’il serait juste de faire.",
+      "question": "Quel engagement concret me permettrait de passer du doute à la décision ?",
+      "week": [
+        "Pour une petite décision, sépare sur le papier ce qui est confirmé de ce que tu imagines.",
+        "Prends position sur un choix réversible avant de demander l’avis d’un proche.",
+        "Reviens sur une difficulté de la semaine et nomme la ressource personnelle qui t’a aidé à la traverser."
+      ]
+    },
+    "radarScene": {
+      "balanced": "Pour une sortie en famille, tu vérifies le rendez-vous et tu proposes un abri en cas de pluie.",
+      "pressure": "Un proche tarde à répondre. Tu cherches plusieurs confirmations et tu imagines des difficultés avant d’avoir des nouvelles."
+    },
+    "collier": {
+      "title": "Vérifier le sens d’un regard",
+      "scene": "Pendant le repas, un proche baisse les yeux après ta plaisanterie. Sur le chemin du retour, tu repasses la scène en te demandant si tu l’as blessé.",
+      "action": "Quand vous êtes tranquilles, décris ce que tu as vu et pose une question ouverte. Laisse sa réponse remplacer l’explication que tu avais imaginée.",
+      "phrase": "Tout à l’heure, tu as baissé les yeux après ma blague. Comment tu l’as prise ?",
+      "reflection": "Qu’est-ce que l’autre m’a dit que son regard seul ne pouvait pas m’apprendre ?",
+      "chapter": "Les signes faits avec l’œil",
+      "page": 61,
+      "idea": "Ibn Hazm décrit des regards capables de transmettre beaucoup entre deux personnes qui ont déjà appris à en partager le sens."
+    },
+    "capsule": {
+      "scene": "Un proche doit te rappeler demain. Tu as déjà laissé un message, mais ton esprit invente un nouveau scénario chaque fois que tu regardes l’écran.",
+      "dialogue": "J’attends son appel. En attendant, je pose le téléphone. Tu me racontes ta journée ?",
+      "practice": "Pendant un moment de calme, nomme devant Allah ce qui t’inquiète. Identifie la prochaine chose utile que tu peux réellement faire. En attendant, rends ton attention à la personne avec qui tu passes la soirée.",
+      "question": "Qu’ai-je pu confier à Allah, et de quoi ai-je pu m’occuper aujourd’hui ?"
+    }
+  },
+  {
+    "id": 7,
+    "name": "L’enthousiaste",
+    "tagline": "Le goût des possibles",
+    "motive": "Garder la liberté de découvrir, de créer et de savourer la vie.",
+    "fear": "Se sentir enfermé dans la privation ou dans une peine qui dure.",
+    "strengths": [
+      "Imagine plusieurs chemins possibles",
+      "Redonne courage par son enthousiasme",
+      "Rebondit quand le programme change"
+    ],
+    "pitfalls": [
+      "Se disperse entre plusieurs envies",
+      "Change de sujet devant une peine",
+      "S’engage avant de vérifier son temps"
+    ],
+    "scene": "Un week-end se libère. En quelques minutes tu imagines la mer, une randonnée et un grand repas. Choisir une seule idée devient la partie la plus difficile.",
+    "practice": "Choisis une activité et mène-la jusqu’au bout. Avant de passer à la suivante, nomme le moment précis que tu as aimé.",
+    "wings": [
+      "La vigilance du 6 peut t’aider à rendre une aventure possible pour tout le groupe.",
+      "L’assurance du 8 peut te pousser à ouvrir la voie et à entraîner les autres."
+    ],
+    "lines": {
+      "stress": {
+        "to": 1,
+        "text": "Quand les options se ferment, tu peux devenir impatient et vouloir que tout se passe exactement à ta manière."
+      },
+      "growth": {
+        "to": 5,
+        "text": "T’attarder sur une seule question peut t’offrir le plaisir d’une découverte plus profonde."
+      }
+    },
+    "spiritual": {
+      "arabic": "السَّائِحُونَ",
+      "meaning": "Ceux qui jeûnent, selon l’explication d’Ibn Kathîr.",
+      "ref": "At-Tawbah · 9, 112",
+      "advice": "Au moment de rompre le jeûne, prends le temps de goûter la première gorgée d’eau. Qu’est-ce que l’attente t’a permis de retrouver dans ce geste simple ?",
+      "additional": {
+        "ref": "Ibrâhîm · 14, 7",
+        "meaning": "Si vous faites preuve de reconnaissance, Je vous accorderai davantage.",
+        "url": "https://quran.com/fr/14/7",
+        "arabic": "لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ",
+        "extent": "extrait"
+      },
+      "heart": {
+        "title": "Rester présent quand la visite devient difficile",
+        "scene": "Tu rends visite à un proche qui traverse une épreuve. Il commence à raconter une journée pénible. Tu cherches déjà une plaisanterie pour le faire sourire.",
+        "practice": "Demande à Allah la patience de rester auprès de lui. Laisse-le terminer. Quand le silence arrive, tu peux lui demander « Tu veux m’en dire plus, ou tu préfères qu’on reste un peu ensemble ? »",
+        "reminderAr": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+        "transliteration": "Lâ hawla wa lâ qouwwata illâ billâh",
+        "reminder": "Il n’y a de force ni de puissance qu’avec Allah.",
+        "question": "À quel moment ai-je laissé à l’autre le temps dont il avait besoin ?",
+        "passage": {
+          "label": "La patience dans l’épreuve",
+          "summary": "Au début du livre, Ibn al-Qayyim associe l’épreuve à la patience et montre comment celle-ci engage aussi nos paroles et nos gestes.",
+          "pages": "5–6",
+          "url": "https://ibnalqayim.net/read/al-wabil-al-sayyib/54"
+        }
+      }
+    },
+    "radarAxes": [
+      {
+        "label": "Imagination",
+        "balanced": 4,
+        "pressure": 5,
+        "example": "Pour le week-end, tu proposes une balade et une solution de repli qui plaisent aux enfants."
+      },
+      {
+        "label": "Dispersion",
+        "balanced": 2,
+        "pressure": 5,
+        "example": "Tu ouvres quatre discussions sur des sorties différentes et aucune date n’est fixée."
+      },
+      {
+        "label": "Enthousiasme",
+        "balanced": 5,
+        "pressure": 3,
+        "example": "Tu proposes un jeu qui redonne de l’élan au groupe après une annulation."
+      },
+      {
+        "label": "Évitement",
+        "balanced": 1,
+        "pressure": 4,
+        "example": "Quand un proche parle de sa peine, tu passes aussitôt au programme du week-end."
+      },
+      {
+        "label": "Souplesse",
+        "balanced": 4,
+        "pressure": 2,
+        "example": "Quand le train est supprimé, tu ajustes l’heure du repas avec les personnes qui attendaient."
+      },
+      {
+        "label": "Surengagement",
+        "balanced": 2,
+        "pressure": 3,
+        "example": "Tu dis oui à deux visites le même après-midi avant de regarder le temps de trajet."
+      }
+    ],
+    "depth": {
+      "innerVoice": "Et si on essayait autrement, juste pour voir ce que ça pourrait ouvrir ?",
+      "earlySign": "Tu fais une plaisanterie ou proposes une sortie dès qu’un proche commence à parler d’une déception.",
+      "recovery": "Reste un instant sur le même sujet et demande ce que la personne a trouvé le plus difficile.",
+      "contexts": [
+        {
+          "label": "En couple",
+          "scene": "À peine les billets du week-end réservés, tu vois une autre destination qui te tente davantage.",
+          "response": "Demande à ton partenaire ce qu’il attend du séjour réservé et choisissez-en un moment à savourer ensemble."
+        },
+        {
+          "label": "En famille",
+          "scene": "Tu as promis une activité à deux enfants à la même heure.",
+          "response": "Reconnais le chevauchement et conviens avec chacun d’un horaire que tu peux réellement tenir."
+        },
+        {
+          "label": "En équipe",
+          "scene": "Au milieu d’une réunion, tu as déjà trois idées pour remplacer le projet que le groupe vient de choisir.",
+          "response": "Note les idées pour plus tard et mène à bien une première action du projet retenu."
+        }
+      ],
+      "say": "Ton idée me plaît, quelle place lui reste-t-il dans ce qu’on a déjà prévu ?",
+      "avoid": "De toute façon, tu passes toujours à autre chose.",
+      "why": "Relier ton enthousiasme au temps disponible t’aide à garder un engagement qui reste un vrai choix.",
+      "similarId": 3,
+      "sharedAction": "Tous deux peuvent proposer dès le lundi une nouvelle activité pour l’équipe.",
+      "difference": "Le 7 peut surtout apprécier la liberté d’explorer une piste inédite, tandis que le 3 se mobilise souvent pour obtenir un résultat qui compte à ses yeux.",
+      "question": "Quand j’ai envie de changer de programme, qu’est-ce que j’espère découvrir ou éviter ?",
+      "week": [
+        "Pendant un moment agréable, laisse le téléphone de côté et remarque ce qui te plaît déjà.",
+        "Écoute jusqu’au bout le récit d’une contrariété avant de proposer une solution.",
+        "Termine une petite promesse en suspens, puis demande à l’autre ce que cela a changé pour lui."
+      ]
+    },
+    "radarScene": {
+      "balanced": "Quand une sortie est annulée, tu proposes une balade et tu conviens d’une heure qui arrange tout le monde.",
+      "pressure": "La déception pèse. Tu lances plusieurs nouvelles idées à la fois et tu promets deux visites au même moment."
+    },
+    "collier": {
+      "title": "Tenir un rendez-vous tout simple",
+      "scene": "Une sortie improvisée te tente. Tu avais déjà promis à ton père de passer prendre le thé, et vous avez reporté deux fois.",
+      "action": "Garde ce moment avec lui. À table, invite-le à raconter quelque chose de son choix et laisse l’après-midi suivre le fil de son histoire.",
+      "phrase": "Je viens pour le thé comme prévu. La dernière fois, tu commençais à me raconter ton premier travail…",
+      "reflection": "Quel moment de cette visite aurais-je manqué en changeant de programme ?",
+      "chapter": "L’union",
+      "page": 104,
+      "idea": "Ibn Hazm s’attarde sur la joie des retrouvailles et sur l’attente heureuse que peut déjà faire naître une visite promise."
+    },
+    "capsule": {
+      "scene": "Tu rends visite à un proche qui traverse une épreuve. Il commence à raconter une journée pénible. Tu cherches déjà une plaisanterie pour le faire sourire.",
+      "dialogue": "Je peux rester un moment. Tu veux continuer à raconter ou qu’on reste en silence ?",
+      "practice": "Demande à Allah la patience de rester auprès de lui. Laisse-le terminer. Quand le silence arrive, tu peux lui demander « Tu veux m’en dire plus, ou tu préfères qu’on reste un peu ensemble ? »",
+      "question": "À quel moment ai-je laissé à l’autre le temps dont il avait besoin ?"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Le protecteur",
+    "tagline": "Le courage de défendre",
+    "motive": "Rester maître de ses choix et protéger les personnes qui comptent.",
+    "fear": "Être dominé ou voir sa vulnérabilité utilisée contre soi.",
+    "strengths": [
+      "Ose intervenir devant une injustice",
+      "Prend une décision en situation difficile",
+      "Défend quelqu’un qui peine à se faire entendre"
+    ],
+    "pitfalls": [
+      "Parle parfois à la place de l’autre",
+      "Impose son rythme au groupe",
+      "Cache ce qui le touche derrière la colère"
+    ],
+    "scene": "À table, on coupe la parole au plus jeune. Tu interviens aussitôt. Ton geste peut lui rendre la parole, surtout si tu prends ensuite le temps de l’écouter.",
+    "practice": "Si tu veux défendre quelqu’un, demande-lui « Qu’aimerais-tu que je fasse ? » et respecte sa réponse.",
+    "wings": [
+      "La spontanéité du 7 peut apporter de l’audace et de l’humour à tes projets.",
+      "Le calme du 9 peut t’aider à tenir une position ferme sans hausser la voix."
+    ],
+    "lines": {
+      "stress": {
+        "to": 5,
+        "text": "Tu peux te retirer, garder les informations pour toi et essayer de tout résoudre seul."
+      },
+      "growth": {
+        "to": 2,
+        "text": "Exprimer ta tendresse ou demander comment aider peut rendre ta force plus accueillante."
+      }
+    },
+    "spiritual": {
+      "arabic": "وَالنَّاهُونَ عَنِ الْمُنْكَرِ",
+      "meaning": "Ceux qui interdisent le blâmable.",
+      "ref": "At-Tawbah · 9, 112",
+      "advice": "Si quelqu’un est humilié, pose une limite avec dignité. Puis rends la parole à la personne touchée pour qu’elle puisse exprimer ce dont elle a besoin.",
+      "additional": {
+        "ref": "An-Nisâ’ · 4, 135",
+        "meaning": "Tenez fermement à la justice et témoignez pour Allah, même contre vous-mêmes, vos parents ou vos proches.",
+        "url": "https://quran.com/fr/4/135",
+        "arabic": "كُونُوا قَوَّامِينَ بِالْقِسْطِ شُهَدَاءَ لِلَّهِ وَلَوْ عَلَىٰ أَنفُسِكُمْ أَوِ الْوَالِدَيْنِ وَالْأَقْرَبِينَ",
+        "extent": "extrait"
+      },
+      "heart": {
+        "title": "Défendre quelqu’un en pesant ses mots",
+        "scene": "Dans le groupe familial, quelqu’un se moque d’un absent. Ta réponse est déjà écrite. Elle contient une remarque blessante sur l’auteur du message.",
+        "practice": "Invoque Allah avant d’appuyer sur « envoyer ». Relis tes mots et garde la phrase qui protège la personne visée. Tu pourrais écrire « Je préférerais qu’on lui laisse la possibilité de répondre elle-même. »",
+        "reminderAr": "سُبْحَانَ اللَّهِ",
+        "transliteration": "Soubhânallâh",
+        "reminder": "Gloire à Allah.",
+        "question": "Quels mots ont permis de défendre quelqu’un tout en préservant la dignité de chacun ?",
+        "passage": {
+          "label": "Préserver sa langue",
+          "summary": "Parmi les bienfaits du rappel, Ibn al-Qayyim cite la place qu’il prend sur la langue et qui l’éloigne de la médisance, du mensonge et des paroles qui divisent.",
+          "pages": "98–99",
+          "url": "https://ibnalqayim.net/read/al-wabil-al-sayyib/147"
+        }
+      }
+    },
+    "radarAxes": [
+      {
+        "label": "Courage",
+        "balanced": 4,
+        "pressure": 5,
+        "example": "Tu interromps une moquerie et tu dis clairement pourquoi elle t’a heurté."
+      },
+      {
+        "label": "Dureté",
+        "balanced": 1,
+        "pressure": 4,
+        "example": "La remarque t’a blessé et tu hausses le ton avant d’avoir pu le dire."
+      },
+      {
+        "label": "Décision",
+        "balanced": 5,
+        "pressure": 5,
+        "example": "Quand le groupe hésite et que le train va partir, tu tranches après avoir vérifié que tout le monde est là."
+      },
+      {
+        "label": "Contrôle",
+        "balanced": 2,
+        "pressure": 5,
+        "example": "Tu imposes l’heure du départ alors que deux personnes essaient encore de signaler une contrainte."
+      },
+      {
+        "label": "Protection",
+        "balanced": 4,
+        "pressure": 3,
+        "example": "Tu rends la parole au plus jeune et tu attends qu’il termine sa phrase."
+      },
+      {
+        "label": "Parole confisquée",
+        "balanced": 1,
+        "pressure": 4,
+        "example": "En voulant le défendre, tu réponds à toutes les questions qu’on lui adresse."
+      }
+    ],
+    "depth": {
+      "innerVoice": "Je veux pouvoir choisir et je tiens à ce que personne ne soit laissé sans défense.",
+      "earlySign": "Tu commences à répondre au nom d’une personne qui n’a pas encore eu le temps de s’exprimer.",
+      "recovery": "Ralentis ton débit et invite-la à dire elle-même ce qu’elle attend de toi.",
+      "contexts": [
+        {
+          "label": "En couple",
+          "scene": "Un désaccord sur le budget te pousse à annoncer seul la décision finale.",
+          "response": "Dis ce que tu veux protéger et laisse ton partenaire exposer sa propre priorité avant de décider ensemble."
+        },
+        {
+          "label": "En famille",
+          "scene": "Un adolescent raconte une remarque injuste et tu t’apprêtes à appeler immédiatement l’adulte concerné.",
+          "response": "Demande-lui s’il veut ton écoute, un conseil ou ta présence pour en parler lui-même."
+        },
+        {
+          "label": "En équipe",
+          "scene": "Un collègue est plusieurs fois interrompu et tu as envie de remettre tout le monde à sa place.",
+          "response": "Rends-lui la parole par son prénom et attends qu’il finisse son idée."
+        }
+      ],
+      "say": "J’entends ce que tu défends et j’aimerais pouvoir t’expliquer mon point de vue jusqu’au bout.",
+      "avoid": "Puisque tu sais toujours mieux que tout le monde, décide pour nous.",
+      "why": "Une parole directe qui pose une limite te permet d’entrer dans un échange franc sans deviner ce que l’autre retient.",
+      "similarId": 1,
+      "sharedAction": "Tous deux peuvent intervenir dès qu’ils voient quelqu’un traité injustement.",
+      "difference": "Le 8 peut d’abord ressentir l’urgence d’arrêter un rapport de force, tandis que le 1 peut surtout vouloir faire respecter une règle équitable pour chacun.",
+      "question": "Quand je prends les choses en main, quelle décision pourrait rester à la personne que je veux protéger ?",
+      "week": [
+        "Dans un échange animé, laisse deux secondes de silence après la fin de chaque réponse.",
+        "Dis à une personne de confiance ce qui t’a touché sous la contrariété.",
+        "Soutiens une personne en lui laissant décider de la forme et du moment de ton aide."
+      ]
+    },
+    "radarScene": {
+      "balanced": "Sur le quai de la gare, tu interviens quand un plus jeune est bousculé, puis tu lui laisses raconter ce qui s’est passé.",
+      "pressure": "Le train arrive et les voix montent. Tu imposes le départ et tu réponds à la place du proche que tu veux protéger."
+    },
+    "collier": {
+      "title": "Protéger la confidence de l’autre",
+      "scene": "Ton frère te confie qu’il envisage de quitter son travail. Au dîner, quelqu’un demande pourquoi il paraît préoccupé. Tu as envie de répondre pour lui.",
+      "action": "Laisse ton frère choisir ce qu’il souhaite raconter. Plus tard, à deux, demande-lui comment il aimerait que tu réagisses si la question revient.",
+      "phrase": "Si on m’en reparle, tu préfères que je leur dise de te poser la question, ou que je change de sujet ?",
+      "reflection": "Ai-je laissé à mon proche la maîtrise de son histoire ?",
+      "chapter": "La fidélité",
+      "page": 133,
+      "idea": "Ibn Hazm raconte l’histoire d’une personne qui refuse de révéler ce qu’on lui a confié, même quand son silence lui coûte dans une autre relation."
+    },
+    "capsule": {
+      "scene": "Dans le groupe familial, quelqu’un se moque d’un absent. Ta réponse est déjà écrite. Elle contient une remarque blessante sur l’auteur du message.",
+      "dialogue": "J’aimerais qu’on lui laisse la parole quand il sera là.",
+      "practice": "Invoque Allah avant d’appuyer sur « envoyer ». Relis tes mots et garde la phrase qui protège la personne visée. Tu pourrais écrire « Je préférerais qu’on lui laisse la possibilité de répondre elle-même. »",
+      "question": "Quels mots ont permis de défendre quelqu’un tout en préservant la dignité de chacun ?"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Le médiateur",
+    "tagline": "L’art de faire une place",
+    "motive": "Vivre en paix et garder un lien avec des personnes aux avis différents.",
+    "fear": "Voir un désaccord briser une relation importante.",
+    "strengths": [
+      "Écoute plusieurs points de vue",
+      "Apaise une discussion tendue",
+      "Accueille ceux qui restent en retrait"
+    ],
+    "pitfalls": [
+      "Tait ses préférences pour préserver l’entente",
+      "Diffère une discussion nécessaire",
+      "Dit oui puis résiste en silence"
+    ],
+    "scene": "Tout le monde débat du lieu du prochain repas. Tu comprends chaque point de vue. Pourtant, personne n’a entendu le tien et, cette fois, tu aurais aimé recevoir.",
+    "practice": "Lors d’un choix en famille, formule ta préférence avant que les autres aient décidé. Commence par « Moi, j’aimerais… »",
+    "wings": [
+      "L’assurance du 8 peut t’aider à poser une limite qui protège la relation.",
+      "Les convictions du 1 peuvent t’aider à défendre une solution que tu trouves juste."
+    ],
+    "lines": {
+      "stress": {
+        "to": 6,
+        "text": "Quand la tension reste sous silence, tu peux te mettre à redouter toutes les suites possibles d’un désaccord."
+      },
+      "growth": {
+        "to": 3,
+        "text": "Donner une échéance à ton propre projet peut t’aider à prendre ta place parmi les autres."
+      }
+    },
+    "spiritual": {
+      "arabic": "الْآمِرُونَ بِالْمَعْرُوفِ",
+      "meaning": "Ceux qui encouragent le bien.",
+      "ref": "At-Tawbah · 9, 112",
+      "advice": "Si deux proches se disputent, propose un premier geste de réconciliation. Tu peux dire « J’aimerais que chacun ait le temps de parler, et j’aimerais vous écouter. »",
+      "additional": {
+        "ref": "Al-Hujurât · 49, 10",
+        "meaning": "Les croyants sont frères. Œuvrez à réconcilier vos deux frères.",
+        "url": "https://quran.com/fr/49/10",
+        "arabic": "إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ فَأَصْلِحُوا بَيْنَ أَخَوَيْكُمْ",
+        "extent": "extrait"
+      },
+      "heart": {
+        "title": "Tenir une petite promesse laissée en suspens",
+        "scene": "Tu avais promis d’appeler un proche après un malentendu. Plusieurs jours ont passé. Chaque fois que tu y repenses, tu remets l’appel au lendemain.",
+        "practice": "Prends un instant pour te rappeler Allah et Lui demander pardon si ton silence a blessé. Fais le premier pas avec des mots simples, par exemple « Je t’avais promis de rappeler. Est-ce un bon moment ? »",
+        "reminderAr": "أَسْتَغْفِرُ اللَّهَ",
+        "transliteration": "Astaghfiroullâh",
+        "reminder": "Je demande pardon à Allah.",
+        "question": "Quel premier pas a rendu possible une conversation que je remettais à plus tard ?",
+        "passage": {
+          "label": "Le cœur et le miroir",
+          "summary": "Ibn al-Qayyim compare le cœur à un miroir qui se ternit avec l’insouciance et la faute. Il associe sa clarté retrouvée au rappel d’Allah et à la demande de pardon.",
+          "pages": "92",
+          "url": "https://ibnalqayim.net/read/al-wabil-al-sayyib/141"
+        }
+      }
+    },
+    "radarAxes": [
+      {
+        "label": "Écoute",
+        "balanced": 5,
+        "pressure": 3,
+        "example": "Tu reformules les deux propositions pour vérifier que chacun se sent compris."
+      },
+      {
+        "label": "Effacement",
+        "balanced": 2,
+        "pressure": 5,
+        "example": "Tu dis « Comme vous voulez » alors que tu aurais vraiment aimé recevoir chez toi."
+      },
+      {
+        "label": "Apaisement",
+        "balanced": 4,
+        "pressure": 5,
+        "example": "Tu proposes une pause, puis un moment précis pour reprendre le désaccord au calme."
+      },
+      {
+        "label": "Évitement",
+        "balanced": 1,
+        "pressure": 4,
+        "example": "Tu remets la discussion à plus tard plusieurs soirs de suite, même quand le calme est revenu."
+      },
+      {
+        "label": "Disponibilité",
+        "balanced": 5,
+        "pressure": 3,
+        "example": "Tu réserves une place à la personne en retrait et tu lui demandes comment elle aimerait participer."
+      },
+      {
+        "label": "Résistance muette",
+        "balanced": 1,
+        "pressure": 3,
+        "example": "Tu acceptes de préparer le repas, puis tu tardes à t’y mettre parce que cette décision te pèse."
+      }
+    ],
+    "depth": {
+      "innerVoice": "J’aimerais qu’on puisse rester proches même si chacun souhaite quelque chose de différent.",
+      "earlySign": "Tu dis que tout te convient et tu commences plus tard à repousser ce que tu as accepté.",
+      "recovery": "Reviens sur le choix pendant qu’il est encore possible de le modifier et dis ce que tu préfères en une phrase.",
+      "contexts": [
+        {
+          "label": "En couple",
+          "scene": "Ton partenaire choisit encore le programme de la soirée après ton habituel « comme tu veux ».",
+          "response": "Propose le film que tu aimerais voir et demande-lui ce qui lui plairait à son tour."
+        },
+        {
+          "label": "En famille",
+          "scene": "Deux proches te demandent de transmettre leurs reproches à propos d’un repas.",
+          "response": "Dis que tu tiens à chacun et propose qu’ils se parlent directement à un moment convenu."
+        },
+        {
+          "label": "En équipe",
+          "scene": "L’équipe valide une date qui tombe pendant ton absence et tu hésites à interrompre la réunion.",
+          "response": "Signale ton indisponibilité avant la fin et présente un autre créneau précis."
+        }
+      ],
+      "say": "Qu’aimerais-tu, toi, si on prenait le temps de chercher une solution pour chacun ?",
+      "avoid": "On sait bien que toi, ça t’est égal.",
+      "why": "Pouvoir exprimer une préférence et garder un lien chaleureux rend le désaccord plus facile à traverser.",
+      "similarId": 2,
+      "sharedAction": "Tous deux peuvent accepter de changer leur programme pour arranger un proche.",
+      "difference": "Le 9 peut chercher avant tout à préserver l’entente, tandis que le 2 peut être surtout sensible au besoin de la personne et à la place qu’il occupe auprès d’elle.",
+      "question": "Si j’étais certain que la relation resterait chaleureuse, qu’oserais-je demander maintenant ?",
+      "week": [
+        "Écris ton premier choix avant une petite décision collective.",
+        "Exprime un désaccord sur un sujet simple, puis laisse ton proche t’expliquer son avis.",
+        "Rouvre une conversation que tu repousses et convenez d’un premier pas que chacun accepte vraiment."
+      ]
+    },
+    "radarScene": {
+      "balanced": "Pour le prochain repas de famille, tu écoutes les préférences et tu dis que recevoir chez toi te ferait plaisir.",
+      "pressure": "Deux personnes se disputent. Tu dis que tout te convient, puis tu repousses la préparation d’un repas que tu n’as pas choisi."
+    },
+    "collier": {
+      "title": "Dire doucement ce que tu préfères",
+      "scene": "Vous préparez le dimanche en famille. Tu dis « comme vous voulez » et tu espères que quelqu’un comprendra que tu aimerais rester à la maison.",
+      "action": "Avant que le programme soit décidé, exprime ton souhait en une phrase. Invite ensuite chacun à donner le sien.",
+      "phrase": "Moi, j’aimerais rester à la maison pour déjeuner tous ensemble. Et vous, de quoi avez-vous envie ?",
+      "reflection": "Les autres ont-ils eu l’occasion de prendre en compte mon vrai souhait ?",
+      "chapter": "Les allusions de la parole",
+      "page": 59,
+      "idea": "Ibn Hazm décrit l’art de faire passer un sentiment à demi-mot. Cette scène invite à observer ce qui se perd quand nos proches doivent deviner notre préférence."
+    },
+    "capsule": {
+      "scene": "Tu avais promis d’appeler un proche après un malentendu. Plusieurs jours ont passé. Chaque fois que tu y repenses, tu remets l’appel au lendemain.",
+      "dialogue": "Je t’avais promis de rappeler. Est-ce que tu as un moment maintenant ?",
+      "practice": "Prends un instant pour te rappeler Allah et Lui demander pardon si ton silence a blessé. Fais le premier pas avec des mots simples, par exemple « Je t’avais promis de rappeler. Est-ce un bon moment ? »",
+      "question": "Quel premier pas a rendu possible une conversation que je remettais à plus tard ?"
+    }
+  }
+]
