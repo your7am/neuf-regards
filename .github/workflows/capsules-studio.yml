@@ -49,8 +49,12 @@ jobs:
               sections[card] += " " + " ".join(words)
           model = lab["WhisperModel"]("small", device="cpu", compute_type="int8", cpu_threads=2)
           sections = [s.strip() for s in sections]
-          _, _, duration = lab["reperes"](sections, name.with_suffix(".mp4"), model)
-          assert 57 < duration < 61
+          import tempfile
+          with tempfile.TemporaryDirectory() as work:
+              lab["monter"].__globals__["SORTIE"] = Path(work)
+              lab["monter"](3, sections, name.with_suffix(".mp4").resolve().as_uri(), model)
+              test_film = Path(work) / "type-03.mp4"
+              assert 59 < float(lab["sonder"](test_film)["format"]["duration"]) < 62
           PY
       - name: Monter les voix et synchroniser les sous-titres
         if: ${{ hashFiles('scripts/studio/narrations.json') != '' }}
