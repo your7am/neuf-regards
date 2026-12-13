@@ -4,15 +4,21 @@ on:
     branches: [studio/capsules-fr]
     paths:
       - '.github/workflows/capsules-studio.yml'
-      - 'scripts/studio/**'
+      - 'scripts/studio/narrations.json'
+      - 'scripts/studio/monter.py'
+concurrency:
+  group: montage-capsules-studio
+  cancel-in-progress: true
 permissions:
-  contents: read
+  contents: write
 jobs:
   montage:
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Installer les outils de montage
         run: |
           sudo apt-get update -qq
@@ -27,11 +33,32 @@ jobs:
           done
       - name: Monter les voix et synchroniser les sous-titres
         if: ${{ hashFiles('scripts/studio/narrations.json') != '' }}
-        run: /tmp/nr-studio/bin/python scripts/studio/monter.py scripts/studio/narrations.json
-      - name: Conserver les capsules pour l'écoute et la publication
+        env:
+          HF_HUB_DISABLE_XET: 1
+        run: |
+          set -euo pipefail
+          # Ces six cartes sont celles du montage source d'une minute.
+          git restore --source 801d2a733acbfdf89ab72452ca0bae6e032e0172 --worktree -- dist/assets/videos
+          /tmp/nr-studio/bin/python scripts/studio/monter.py scripts/studio/narrations.json
+          git restore --worktree -- dist/assets/videos
+      - name: Conserver les capsules pour l’écoute
         if: ${{ hashFiles('build/studio/*.mp4') != '' }}
         uses: actions/upload-artifact@v4
         with:
           name: capsules-neuf-regards
           path: build/studio/
           retention-days: 7
+      - name: Intégrer les capsules et actualiser la copie portable
+        if: ${{ hashFiles('build/studio/*.mp4') != '' }}
+        run: |
+          set -euo pipefail
+          git pull --ff-only origin studio/capsules-fr
+          cp build/studio/type-*.mp4 build/studio/type-*.vtt dist/assets/videos/
+          python scripts/export_portable.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- dist/assets/videos/ dist/Neuf-Regards.html
+          if ! git diff --cached --quiet; then
+            git commit -m 'Intégrer les capsules françaises et leurs sous-titres synchronisés'
+            git push origin HEAD:refs/heads/studio/capsules-fr
+          fi
