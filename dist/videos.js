@@ -106,15 +106,20 @@ function sourceFor(profile, value) {
   const custom = videoFrom(value);
   const base = window.NR_CAPSULE_BASE || "assets/videos/";
   const url = new URL(base + file, document.baseURI).href;
-  const audioEdition = "?v=narration-fr-1";
+  const audioEdition = "?v=studio-fr-2";
   const official = [publishedFilmBase + file, url];
-  if (custom && !official.some(path => custom.url === path || custom.url === path + audioEdition)) return custom;
+  if (custom) {
+    const address = new URL(custom.url);
+    const edition = address.search;
+    address.search = "";
+    if (!official.includes(address.href) || !["", "?v=narration-fr-1", audioEdition].includes(edition)) return custom;
+  }
   return {
     kind: "film",
     provider: "Neuf Regards",
     url: url + audioEdition,
     player: url + audioEdition,
-    captions: window.NR_CAPSULE_CAPTIONS?.[profile.id] || new URL(base + name + ".vtt", document.baseURI).href,
+    captions: window.NR_CAPSULE_CAPTIONS?.[profile.id] || new URL(base + name + ".vtt" + audioEdition, document.baseURI).href,
     poster: window.NR_CAPSULE_POSTERS?.[profile.id] || new URL(base + name + ".jpg", document.baseURI).href
   };
 }
@@ -176,6 +181,11 @@ function capsuleText(profile, compact) {
     details.append(group);
     return group;
   };
+  if (capsule.narration?.length) {
+    const [intro, ...paragraphs] = capsule.narration;
+    const narration = section("La voix off", intro);
+    for (const line of paragraphs) narration.append(node("p", "", line));
+  }
   section("Ses qualités", profile.strengths);
   section("Sous pression", profile.pitfalls);
   const family = section("En famille", capsule.scene);
@@ -209,7 +219,7 @@ function chapter(profile, value, compact = false) {
     const area = player(profile, video);
     const frame = area.querySelector("video");
     frame.addEventListener("play", () => card.classList.add("nr-video-active"), {once: true});
-    content.append(node("p", "nr-video-meta", "1 min · Narration de synthèse en français"), original);
+    content.append(node("p", "nr-video-meta", "Voix française de synthèse · Abdel"), original);
     if (profile.capsule) content.append(capsuleText(profile, compact));
     frame.addEventListener("error", () => {
       const message = node("p", "nr-video-error", "La vidéo n’a pas pu être chargée. Tu peux lire le texte ci-dessous.");
