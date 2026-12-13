@@ -1,0 +1,44 @@
+name: Vérifier la lecture mobile des voix françaises
+on:
+  push:
+    branches: [qa/lecture-studio-fr]
+permissions:
+  contents: read
+jobs:
+  lecture:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - name: Préparer WebKit
+        run: |
+          python -m pip -q install playwright==1.56.0
+          python -m playwright install --with-deps webkit
+      - name: Lire le type trois dans le lecteur public
+        run: |
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              browser = p.webkit.launch()
+              page = browser.new_page(**p.devices["iPhone 13"])
+              page.goto("https://neuf-regards-en-famille.netlify.app/#type-3/video")
+              video = page.locator("video").first
+              video.wait_for()
+              page.wait_for_function("document.querySelector('video')?.currentSrc.includes('studio-fr-2') || document.querySelector('video')?.src.includes('studio-fr-2')")
+              print("Source", video.get_attribute("src"))
+              # Un vrai clic dans le lecteur fournit le geste demandé sur mobile.
+              video.evaluate("""v => {
+                v.addEventListener('click', () => v.play().catch(e => window.playError = e.name), {once: true});
+                v.textTracks[0].mode = 'showing';
+              }""")
+              video.click(position={"x": 30, "y": 30})
+              page.wait_for_function("document.querySelector('video').currentTime > 1", timeout=20000)
+              data=video.evaluate("""v => ({
+                duration:v.duration, time:v.currentTime, muted:v.muted, volume:v.volume,
+                caption:v.textTracks[0].cues.length, captionLang:v.textTracks[0].language,
+                error:v.error?.message || null
+              })""")
+              assert 35 < data["duration"] < 37 and data["muted"] is False and data["volume"] > 0 and data["error"] is None
+              assert data["caption"] > 5 and data["captionLang"] == "fr"
+              print("Lecture WebKit mobile", data)
+              browser.close()
+          PY
