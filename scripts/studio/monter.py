@@ -208,4 +208,4 @@ if __name__ == "__main__":
     modele = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=2)
     for numero, url in sorted(medias.items(), key=lambda item: int(item[0])):
         print("Montage", numero, flush=True)
-        monter(numero, paragraphes[str(numero)], url, modele)
+        monter(numero, paragraphes[int(numero)-1], url, modele)
