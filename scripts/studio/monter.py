@@ -13,6 +13,7 @@ import unicodedata
 import urllib.request
 from pathlib import Path
 
+import numpy as np
 from faster_whisper import WhisperModel
 
 FILMS = Path("dist/assets/videos")
@@ -53,7 +54,10 @@ def reperes(paragraphes, enregistrement, modele):
         plages.append((debut, len(mots)))
     transcrits, instants = [], []
     amorti = 0.0
-    segments, _ = modele.transcribe(str(enregistrement), language="fr", beam_size=4,
+    pcm = subprocess.check_output(["ffmpeg", "-v", "error", "-nostdin", "-i", str(enregistrement),
+                                   "-vn", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"])
+    echantillons = np.frombuffer(pcm, dtype="<f4")
+    segments, _ = modele.transcribe(echantillons, language="fr", beam_size=4,
                                     word_timestamps=True, condition_on_previous_text=False)
     for segment in segments:
         for mot in segment.words or []:
